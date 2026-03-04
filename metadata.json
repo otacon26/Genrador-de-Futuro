@@ -1,0 +1,7 @@
+{
+  "name": "El Generador de Futuro - FP Informática",
+  "description": "Una aplicación web futurista diseñada para ferias de FP, donde los estudiantes pueden predecir su futuro profesional en el sector IT mediante un escaneo facial y un análisis de perfil por IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
